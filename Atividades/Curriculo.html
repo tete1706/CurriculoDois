@@ -3,33 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Currículo</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
- 
-<title>
-    Currículo
-</title>
- 
-<body style="max-width: 500px; background-color: blueviolet; margin: 0 auto; padding: 20px; text-align: center;">  
-  <section style="background-color: #f0f0f0; padding: 10px 20px 10px 20px; margin: 60px; border-radius: 10px;" > <br>
-   <img style="border-radius: 70%; max-width: 180px; " src="perfil.png.png">
-  <h2 > Stephany Calmon </h2>
- 
- 
-  <h3 style="color: blueviolet;">Desenvolvedora Front-End</h3>
-   <label for = "objetivo">Apaixonada por criar experiências digitais incríveis. Especializado em HTML, CSS e JavaScript com foco em interfaces modernas e responsivas.</label> 
- 
-   <br>
-  <h3> Habilidades:</h3>
-  <div style="display: flex;gap: 20px; justify-content: center;">
-    <p style="max-width: 100px;border-radius: 8px;padding: 7px;background-color: transparent; box-shadow: 0px 0px 2px 2px;color:blueviolet ; -webkit-text-fill-color: black;">HTML5</p>
-    <p style="max-width: 100px;;box-shadow: 0px 0px 2px 2px;color: blueviolet;background-color: transparent;padding: 8px; border-radius: 8px;-webkit-text-fill-color: black;">CSS3</p>
-    <p style="max-width: 100px;;box-shadow: 0px 0px 2px 2px;color: blueviolet;background-color: transparent;padding: 8px; border-radius: 8px;-webkit-text-fill-color: black;">JavaScript</p>
-    <p style="max-width: 100px;border-radius: 8px;padding: 7px;background-color: transparent; box-shadow: 0px 0px 2px 2px;color:blueviolet ; -webkit-text-fill-color: black;">Flexbox</p>
 
-  </div>
- <br>
-  <h2 style="background: linear-gradient(to right, blueviolet, #24073f); width: 250px;display: inline-block;margin: 0 auto; padding:5px; border-radius: 15px; box-shadow: 0px 0px 2px 2px;color: #f0f0f0;"> Entre em Contato </h2> <br>
- <br>
+<body>
+
+<section class="card">
+
+    <img class="perfil" src="perfil.png.png">
+    <button id="botaoTema" class="botao-tema">Alternar Tema
+    </button>
+
+    <h2>Stephany Calmon</h2>
+
+    <h3 class="cargo">Desenvolvedora Front-End</h3>
+
+    <p class="objetivo">
+        Apaixonada por criar experiências digitais incríveis.
+        Especializada em HTML, CSS e JavaScript.
+    </p>
+
+    <h3>Habilidades:</h3>
+
+    <div class="habilidades">
+        <p class="habilidade">HTML5</p>
+        <p class="habilidade">CSS3</p>
+        <p class="habilidade">JavaScript</p>
+        <p class="habilidade">Flexbox</p>
+    </div>
+
+    <h2 class="contato">Entre em Contato</h2>
+
+</section>
+
+<script src="card.js"></script>
+
 </body>
 </html>
